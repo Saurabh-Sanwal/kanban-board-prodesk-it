@@ -35,7 +35,11 @@ export default function AddTask({ onAdd }) {
         className="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition shadow-sm"
       >
         + Add
+
+
       </button>
+
+      {/* hello */}
     </div>
   )
 }
